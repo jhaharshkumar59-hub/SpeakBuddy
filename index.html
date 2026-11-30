@@ -3,34 +3,65 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1.0">
-<title>SpeakBuddy</title>
+<meta name="google-site-verification" content="Mz8kGqDRJXW5JDAsue4ggUZ4rNVfqWlR6SDHUNLdPEk" />
+<title>SpeakBuddy — Free English Speaking Partner Online</title>
+<meta name="description" content="Find a free English speaking partner online without signup. Enter your email ID to match with a conversation buddy for 24 hours and practice spoken English.">
+<meta name="keywords" content="english speaking partner, free english speaking practice online, spoken english partner, english conversation buddy, speakbuddy">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://speakbuddy-in.vercel.app/">
+
+<meta property="og:title" content="SpeakBuddy — Free English Speaking Partner Online">
+<meta property="og:description" content="Enter your email ID and get matched with a free English speaking partner for 24 hours. No login required.">
+<meta property="og:url" content="https://speakbuddy-in.vercel.app/">
+<meta property="og:type" content="website">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "SpeakBuddy",
+  "url": "https://speakbuddy-in.vercel.app/",
+  "applicationCategory": "EducationalApplication",
+  "operatingSystem": "All",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+  "description": "Free online English speaking partner matching web app. Enter your email ID to connect with a speaking partner for 24 hours with no repeat matches."
+}
+</script>
+
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
-body{font-family:system-ui,-apple-system,sans-serif;background:#f8fafc;color:#0f172a;min-height:100dvh;display:flex;align-items:center;justify-content:center;padding:20px}
-.w{width:100%;max-width:420px}
+body{font-family:system-ui,-apple-system,sans-serif;background:#f8fafc;color:#0f172a;min-height:100dvh;display:flex;flex-direction:column;align-items:center;padding:28px 18px 42px}
+.w{width:100%;max-width:440px}
 header{text-align:center;margin-bottom:22px}
-.logo{font-size:1.6rem;font-weight:800}.logo span{color:#2563eb}
-.sub{font-size:.95rem;color:#64748b;margin-top:4px}
+.logo{font-size:1.75rem;font-weight:800;letter-spacing:-.4px}.logo span{color:#2563eb}
+.sub{font-size:.95rem;color:#64748b;margin-top:4px;line-height:1.45}
 .card{background:#fff;border:1px solid #e2e8f0;border-radius:16px;padding:24px;box-shadow:0 4px 20px rgba(15,23,42,.04)}
 .hide{display:none!important}
 label{display:block;font-size:.9rem;font-weight:600;margin-bottom:8px}
 input{width:100%;font-size:1rem;padding:14px;border:1.5px solid #e2e8f0;border-radius:12px;margin-bottom:12px;outline:none}
 input:focus{border-color:#2563eb}
-.btn{width:100%;font-size:1rem;font-weight:600;padding:14px;border-radius:12px;border:none;cursor:pointer;text-align:center;text-decoration:none;display:inline-block}
+.btn{width:100%;font-size:.98rem;font-weight:600;padding:13px 14px;border-radius:12px;border:none;cursor:pointer;text-align:center;text-decoration:none;display:inline-block}
 .btn:disabled{opacity:.55;cursor:not-allowed}
 .p{background:#2563eb;color:#fff}.s{background:#f1f5f9;color:#0f172a;border:1px solid #e2e8f0}
 .d{background:transparent;color:#64748b;border:1px solid #e2e8f0;font-size:.9rem;padding:11px}
-.mb{margin-bottom:14px}
+.lo{background:#fff;color:#dc2626;border:1px solid #fecaca;font-size:.9rem;padding:11px}
+.mb{margin-bottom:10px}
+.mb2{margin-bottom:14px}
 .err{color:#dc2626;font-size:.88rem;margin-bottom:12px;word-break:break-word}
-.note{font-size:.82rem;color:#64748b;text-align:center;margin-top:14px}
+.note{font-size:.82rem;color:#64748b;text-align:center;margin-top:14px;line-height:1.45}
 .ctr{text-align:center}
 .pill{display:inline-block;background:#f1f5f9;border:1px solid #e2e8f0;border-radius:999px;padding:6px 14px;font-size:.84rem;margin:14px 0 18px;word-break:break-all}
-.badge{display:inline-block;background:#ecfdf5;color:#065f46;border:1px solid #a7f3d0;font-size:.8rem;font-weight:700;padding:4px 10px;border-radius:999px;margin-bottom:14px}
+.toprow{display:flex;align-items:center;justify-content:space-between;margin-bottom:14px}
+.badge{display:inline-block;background:#ecfdf5;color:#065f46;border:1px solid #a7f3d0;font-size:.8rem;font-weight:700;padding:4px 10px;border-radius:999px}
 .pbox{background:#f8fafc;border:1.5px solid #e2e8f0;border-radius:12px;padding:16px;margin-bottom:14px;text-align:center}
-.pemail{font-size:1.1rem;font-weight:700;word-break:break-all;margin-top:4px}
+.pemail{font-size:1.08rem;font-weight:700;word-break:break-all;margin-top:4px}
 .tbox{background:#f1f5f9;border-radius:12px;padding:12px;text-align:center;margin-bottom:14px}
-footer{margin-top:16px;text-align:center;font-size:.8rem;color:#64748b}
-.dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:#10b981;margin-right:5px}
+.seo{margin-top:26px;background:#fff;border:1px solid #e2e8f0;border-radius:16px;padding:22px 20px}
+.seo h1{font-size:1.12rem;line-height:1.35;margin-bottom:8px;color:#0f172a}
+.seo h2{font-size:.98rem;margin:16px 0 6px;color:#1e293b}
+.seo p,.seo li{font-size:.88rem;color:#475569;line-height:1.55}
+.seo ol{padding-left:18px;margin-top:6px}
+.seo li{margin-bottom:5px}
 </style>
 </head>
 <body>
@@ -42,35 +73,55 @@ footer{margin-top:16px;text-align:center;font-size:.8rem;color:#64748b}
 
   <main id="v1" class="card">
     <label for="em">Your Email ID</label>
-    <input type="email" id="em" placeholder="you@example.com" autocomplete="email">
+    <input type="email" id="em" placeholder="you@example.com" autocomplete="email" onkeydown="if(event.key==='Enter')go()">
     <div id="err" class="err"></div>
     <button type="button" id="goBtn" class="btn p" onclick="go()">Get Partner Email</button>
-    <p class="note">No login required. Each partner stays locked for 24 hours.</p>
+    <p class="note">No password needed. Each partner stays locked for 24 hours and you never repeat the same partner.</p>
   </main>
 
   <section id="v2" class="card hide ctr">
     <h2 style="font-size:1.15rem;margin-bottom:8px">Searching for a partner...</h2>
-    <p class="sub">Keep this tab open. Your screen updates automatically when the next person joins.</p>
+    <p class="sub">Keep this tab open for instant matching—or log out and check back later with this same email. You stay saved in the queue.</p>
     <div class="pill">Your Email: <strong id="myEm"></strong></div>
+    <button type="button" id="shBtn" class="btn p mb" onclick="shareSite()">Invite a Friend / Share Link</button>
+    <button type="button" class="btn lo mb" onclick="logOut()">Log Out (Switch Email)</button>
     <button type="button" id="canBtn" class="btn d" onclick="cancelSearch()">Cancel Search</button>
   </section>
 
   <section id="v3" class="card hide">
-    <div class="badge">● Connected</div>
+    <div class="toprow">
+      <span class="badge">● Connected</span>
+    </div>
     <div class="pbox">
       <div style="font-size:.78rem;color:#64748b;font-weight:700">PARTNER'S EMAIL</div>
       <div id="pEm" class="pemail"></div>
     </div>
     <a id="mlBtn" href="#" class="btn p mb">Send Email</a>
+    <button type="button" id="cpBtn" class="btn s mb2" onclick="copyPartner()">Copy Partner Email</button>
     <div class="tbox">
       <div id="tLbl" style="font-size:.8rem;color:#64748b">Next partner unlocks in</div>
       <div id="tVal" style="font-size:1.1rem;font-weight:700">24:00:00</div>
     </div>
-    <button type="button" id="chBtn" class="btn s" disabled onclick="changeP()">Change Partner (Locked 24h)</button>
+    <button type="button" id="chBtn" class="btn s mb" disabled onclick="changeP()">Change Partner (Locked 24h)</button>
+    <button type="button" class="btn lo" onclick="logOut()">Log Out (Switch Email)</button>
     <p class="note">Paired with <strong id="meLbl"></strong></p>
   </section>
 
-  <footer><span class="dot"></span><span id="st">Live Database Ready</span></footer>
+  <section class="seo">
+    <h1>Practice Spoken English Online with a Free Speaking Partner</h1>
+    <p>SpeakBuddy connects English learners worldwide so you can practice real conversations and build speaking confidence for free—without creating an account or paying fees.</p>
+
+    <h2>How SpeakBuddy Works</h2>
+    <ol>
+      <li><strong>Enter your email ID:</strong> No signup form or password required.</li>
+      <li><strong>Get matched automatically:</strong> Pair with another learner looking for English speaking practice.</li>
+      <li><strong>Start practicing:</strong> Send a quick email to introduce yourself and schedule a voice call or chat.</li>
+    </ol>
+
+    <h2>Frequently Asked Questions</h2>
+    <p><strong>Can I use multiple emails on the same browser?</strong><br>Yes. Tap <em>Log Out (Switch Email)</em> anytime to search with another email address. Entering your previous email again brings back your saved partner automatically.</p>
+    <p style="margin-top:8px"><strong>Will I get the same speaking partner twice?</strong><br>No. SpeakBuddy remembers your match history so every new 24-hour session connects you with a fresh English speaking partner.</p>
+  </section>
 </div>
 
 <script>
@@ -153,6 +204,7 @@ function showMatch(myEmail, pEmail, matchedAt){
   save({ status: "matched", myEmail: myEmail, partnerEmail: pEmail, matchedAt: matchedAt });
   $("pEm").textContent = pEmail;
   $("meLbl").textContent = myEmail;
+  $("cpBtn").textContent = "Copy Partner Email";
   var sub = "Hi! Let's practice English together (SpeakBuddy)";
   var body = "Hi!\r\n\r\nWe got matched as English speaking partners on SpeakBuddy.\r\n\r\nWhen are you free for a quick practice session today? Looking forward to hearing from you!";
   $("mlBtn").href = "mailto:" + pEmail + "?subject=" + encodeURIComponent(sub) + "&body=" + encodeURIComponent(body);
@@ -161,17 +213,17 @@ function showMatch(myEmail, pEmail, matchedAt){
     var rem = (matchedAt + L) - Date.now();
     if(rem <= 0){
       $("tLbl").textContent = "24 hours completed"; $("tVal").textContent = "Unlocked";
-      $("chBtn").disabled = false; $("chBtn").textContent = "Find New Partner"; $("chBtn").className = "btn p";
+      $("chBtn").disabled = false; $("chBtn").textContent = "Find New Partner"; $("chBtn").className = "btn p mb";
     }else{
       $("tLbl").textContent = "Next partner unlocks in"; $("tVal").textContent = fmt(rem);
-      $("chBtn").disabled = true; $("chBtn").textContent = "Change Partner (Locked 24h)"; $("chBtn").className = "btn s";
+      $("chBtn").disabled = true; $("chBtn").textContent = "Change Partner (Locked 24h)"; $("chBtn").className = "btn s mb";
     }
   }
   tick(); ti = setInterval(tick, 1000);
 }
-async function matchOrWait(email){
+async function matchOrWait(email, forceNew){
   var me = await fGet("users", email), past = (me && me.past) || [];
-  if(me && me.status === "matched" && me.partnerEmail && me.matchedAt && (Date.now() - me.matchedAt < L)){
+  if(!forceNew && me && me.status === "matched" && me.partnerEmail && me.matchedAt){
     return { status: "matched", p: me.partnerEmail, t: me.matchedAt };
   }
   var q = await fList("waiting_queue");
@@ -181,6 +233,10 @@ async function matchOrWait(email){
     if(c === email || past.indexOf(c) !== -1) continue;
     if(!(await fGet("waiting_queue", c))) continue;
     var cu = await fGet("users", c), cp = (cu && cu.past) || [];
+    if(cu && cu.status === "matched" && cu.partnerEmail && cu.matchedAt && (Date.now() - cu.matchedAt < L)){
+      await fDeq(c);
+      continue;
+    }
     if(cp.indexOf(email) !== -1) continue;
     var now = Date.now();
     var myNew = past.indexOf(c) === -1 ? past.concat([c]) : past;
@@ -203,13 +259,21 @@ async function go(){
   }
   $("goBtn").disabled = true; $("goBtn").textContent = "Checking...";
   try{
-    var r = await matchOrWait(email);
+    var r = await matchOrWait(email, false);
     if(r.status === "matched") showMatch(email, r.p, r.t);
     else showSearch(email);
   }catch(e){
     $("err").textContent = "Database error: " + (e.message || e);
   }
   $("goBtn").disabled = false; $("goBtn").textContent = "Get Partner Email";
+}
+function logOut(){
+  clearInterval(pi);
+  clearInterval(ti);
+  localStorage.removeItem(K);
+  $("err").textContent = "";
+  $("em").value = "";
+  showV(1);
 }
 async function cancelSearch(){
   var s = load();
@@ -232,10 +296,29 @@ async function changeP(){
   if(!s || !s.myEmail || Date.now() - s.matchedAt < L) return;
   $("chBtn").disabled = true; $("chBtn").textContent = "Searching...";
   try{
-    var r = await matchOrWait(s.myEmail);
+    var r = await matchOrWait(s.myEmail, true);
     if(r.status === "matched") showMatch(s.myEmail, r.p, r.t);
     else showSearch(s.myEmail);
   }catch(e){ $("chBtn").disabled = false; $("chBtn").textContent = "Find New Partner"; }
+}
+async function copyPartner(){
+  var email = $("pEm").textContent;
+  try{
+    await navigator.clipboard.writeText(email);
+    $("cpBtn").textContent = "Copied!";
+    setTimeout(function(){ $("cpBtn").textContent = "Copy Partner Email"; }, 2000);
+  }catch(e){}
+}
+async function shareSite(){
+  var url = "https://speakbuddy-in.vercel.app";
+  if(navigator.share){
+    try{ await navigator.share({ title: "SpeakBuddy", text: "Practice English speaking for free on SpeakBuddy:", url: url }); return; }catch(e){}
+  }
+  try{
+    await navigator.clipboard.writeText(url);
+    $("shBtn").textContent = "Link Copied!";
+    setTimeout(function(){ $("shBtn").textContent = "Invite a Friend / Share Link"; }, 2000);
+  }catch(e){}
 }
 (async function(){
   var s = load();
@@ -248,5 +331,4 @@ async function changeP(){
 })();
 </script>
 </body>
-  </html>
-  
+</html>
