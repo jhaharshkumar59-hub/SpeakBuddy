@@ -8,11 +8,11 @@
 <meta name="description" content="Find a free English speaking partner online without signup. Enter your email ID to match with a conversation buddy for 24 hours and practice spoken English.">
 <meta name="keywords" content="english speaking partner, free english speaking practice online, spoken english partner, english conversation buddy, speakbuddy">
 <meta name="robots" content="index, follow">
-<link rel="canonical" href="https://speakbuddy-in.vercel.app/">
+<link rel="canonical" href="https://speakbuddy-in.pages.dev/">
 
 <meta property="og:title" content="SpeakBuddy — Free English Speaking Partner Online">
 <meta property="og:description" content="Enter your email ID and get matched with a free English speaking partner for 24 hours. No login required.">
-<meta property="og:url" content="https://speakbuddy-in.vercel.app/">
+<meta property="og:url" content="https://speakbuddy-in.pages.dev/">
 <meta property="og:type" content="website">
 
 <script type="application/ld+json">
@@ -20,7 +20,7 @@
   "@context": "https://schema.org",
   "@type": "WebApplication",
   "name": "SpeakBuddy",
-  "url": "https://speakbuddy-in.vercel.app/",
+  "url": "https://speakbuddy-in.pages.dev/",
   "applicationCategory": "EducationalApplication",
   "operatingSystem": "All",
   "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
@@ -45,6 +45,12 @@ input:focus{border-color:#2563eb}
 .p{background:#2563eb;color:#fff}.s{background:#f1f5f9;color:#0f172a;border:1px solid #e2e8f0}
 .d{background:transparent;color:#64748b;border:1px solid #e2e8f0;font-size:.9rem;padding:11px}
 .lo{background:#fff;color:#dc2626;border:1px solid #fecaca;font-size:.9rem;padding:11px}
+.sup-wrap{margin-top:16px;padding-top:14px;border-top:1px solid #e2e8f0}
+.sup-title{font-size:.82rem;font-weight:700;color:#475569;text-align:center;margin-bottom:10px}
+.sup-row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.sup-btn{font-size:.88rem;font-weight:600;padding:11px 10px;border-radius:11px;text-align:center;text-decoration:none;display:block}
+.upi-btn{background:#fef3c7;color:#78350f;border:1px solid #fde68a}
+.pp-btn{background:#eff6ff;color:#1d4ed8;border:1px solid #bfdbfe}
 .mb{margin-bottom:10px}
 .mb2{margin-bottom:14px}
 .err{color:#dc2626;font-size:.88rem;margin-bottom:12px;word-break:break-word}
@@ -121,12 +127,21 @@ input:focus{border-color:#2563eb}
     <h2>Frequently Asked Questions</h2>
     <p><strong>Can I use multiple emails on the same browser?</strong><br>Yes. Tap <em>Log Out (Switch Email)</em> anytime to search with another email address. Entering your previous email again brings back your saved partner automatically.</p>
     <p style="margin-top:8px"><strong>Will I get the same speaking partner twice?</strong><br>No. SpeakBuddy remembers your match history so every new 24-hour session connects you with a fresh English speaking partner.</p>
+
+    <div class="sup-wrap">
+      <div class="sup-title">Support SpeakBuddy</div>
+      <div class="sup-row">
+        <a href="https://buymeatreat.in/mrhkj49" target="_blank" rel="noopener noreferrer" class="sup-btn upi-btn">🇮🇳 UPI Treat</a>
+        <a href="https://paypal.me/mrhkj49" target="_blank" rel="noopener noreferrer" class="sup-btn pp-btn">🌍 PayPal</a>
+      </div>
+    </div>
   </section>
 </div>
 
 <script>
 window.onerror = function(m){ document.getElementById("err").textContent = "JS Error: " + m; };
 var U = "https://firestore.googleapis.com/v1/projects/speakbuddy-ef483/databases/(default)/documents";
+var SITE_URL = "https://speakbuddy-in.pages.dev";
 var L = 86400000, K = "sb_v3", ti = null, pi = null;
 function $(id){ return document.getElementById(id); }
 function save(d){ try{ localStorage.setItem(K, JSON.stringify(d)); }catch(e){} }
@@ -310,7 +325,7 @@ async function copyPartner(){
   }catch(e){}
 }
 async function shareSite(){
-  var url = "https://speakbuddy-in.vercel.app";
+  var url = SITE_URL;
   if(navigator.share){
     try{ await navigator.share({ title: "SpeakBuddy", text: "Practice English speaking for free on SpeakBuddy:", url: url }); return; }catch(e){}
   }
